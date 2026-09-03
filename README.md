@@ -46,9 +46,3 @@ Then visit:
 - API: `http://localhost:8000`
 - RabbitMQ management: `http://localhost:15672`
 - Mongo Express: `http://localhost:8081`
-
-## Suggested "About" section (GitHub sidebar)
-
-> Real-time Reddit sentiment analysis pipeline built with a producer-consumer architecture (RabbitMQ), FastAPI microservices, VADER sentiment scoring, MongoDB, and a live Streamlit dashboard — fully containerized with Docker Compose.
-
-**Topics:** `python` `fastapi` `rabbitmq` `mongodb` `docker` `streamlit` `sentiment-analysis` `microservices` `praw` `prometheus`
